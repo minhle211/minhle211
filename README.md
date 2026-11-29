@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Xin chào, I'm Minh](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=740&height=48&lines=Xin+ch%C3%A0o%2C+I%27m+Minh+%F0%9F%91%8B%3BCS+%2B+Math+%40+TCU%3BSeeking+Summer+2027+SWE+Intern%3BHackUTD+2026+Goldman+Sachs+Track+Winner)](https://github.com/minhle211)
+[![Hello, I'm Minh](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=740&height=48&lines=Hello%2C+I%27m+Minh+%F0%9F%91%8B%3BCS+%2B+Math+%40+TCU%3BSeeking+Summer+2027+SWE+Intern%3BHackUTD+2026+Goldman+Sachs+Track+Winner)](https://github.com/minhle211)
 
 # Minh Le
 
